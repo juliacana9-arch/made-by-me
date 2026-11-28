@@ -1,0 +1,11 @@
+# Contraseña de Gmail para enviar facturas: nunca se sube.
+# En GitHub va config/mail_config.example.php como modelo.
+config/mail_config.php
+
+# Configuración local de Claude
+.claude/
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
